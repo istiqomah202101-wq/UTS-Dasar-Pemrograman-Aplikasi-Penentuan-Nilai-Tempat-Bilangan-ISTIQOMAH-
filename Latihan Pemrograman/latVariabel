@@ -1,0 +1,9 @@
+a = 10
+b = "15" = tipe data string, karena ada tanda kutip (")
+c = '10' = tipe data string, 
+d = 5.0
+bilangan1 =
+inisialisasi variabel : X = 5
+print("namaDepan, usia = "Heri", "25")
+
+

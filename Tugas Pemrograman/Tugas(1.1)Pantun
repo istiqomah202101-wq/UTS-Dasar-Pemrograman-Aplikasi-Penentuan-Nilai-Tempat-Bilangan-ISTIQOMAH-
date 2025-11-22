@@ -1,0 +1,20 @@
+print("ISTIQOMAH, NPM: 250305012\n")
+print("PANTUN NASIHAT \n")
+
+print("Pantun Pertama")
+print("Di kaki gunung ada petani,")
+print("Sedang bicara sama bupati.")
+print("Siapa yang tekun hari ini,")
+print("Akan sukses di masa nanti.\n")
+
+print("Pantun Kedua")
+print("Bungkus kasur dengan karung goni,")
+print("Simpan rapat di dalam lemari.")
+print("Panjatkan syukur di pagi ini,")
+print("Banyak nikmat telah diberi.\n")
+
+print("Pantun Ketiga")
+print("Ibu masak dengan kayu manis,")
+print("Masaknya di hari Kamis.")
+print("Pendidikan akan berbuah manis,")
+print("Jika kita bersikap optimis.")
