@@ -1,2 +1,13 @@
-*.zip filter=lfs diff=lfs merge=lfs -text
-*.docx filter=lfs diff=lfs merge=lfs -text
+# File installer / besar
+*.exe
+*.msix
+*.zip
+
+# File sementara / cache
+__pycache__/
+*.pyc
+*.log
+*.tmp
+
+# VSCode settings
+.vscode/
