@@ -1,6 +1,4 @@
-# File besar
 *.exe
 *.msix
 *.zip
-*.pdf
 *.docx
