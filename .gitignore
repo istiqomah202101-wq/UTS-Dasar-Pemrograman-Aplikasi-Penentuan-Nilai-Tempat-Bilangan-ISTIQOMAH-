@@ -1,17 +1,6 @@
-# File Python cache
-__pycache__/
-*.pyc
-
-# File sementara
-*.log
-*.tmp
-
-# File besar atau installer
+# File besar
 *.exe
 *.msix
 *.zip
 *.pdf
 *.docx
-
-# VSCode settings
-.vscode/
